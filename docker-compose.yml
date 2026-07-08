@@ -1,0 +1,45 @@
+services:
+  rabbitmq:
+    image: rabbitmq:4-management
+    container_name: cybunnymq
+    ports:
+      - "15672:15672"
+      - "5672:5672"
+    volumes:
+      - rabbitmq-data:/var/lib/rabbitmq
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  gate:
+    build: .
+    command: ["gate"]
+    environment:
+      RABBITMQ_HOST: rabbitmq
+    volumes:
+      - world-state:/app/data
+    restart: unless-stopped
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+
+  carekeeper:
+    build: .
+    command: ["caretaker"]
+    environment:
+      RABBITMQ_HOST: rabbitmq
+    volumes:
+      - world-state:/app/data
+    restart: unless-stopped
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+    deploy:
+      replicas: 3
+
+volumes:
+  rabbitmq-data:
+  world-state:

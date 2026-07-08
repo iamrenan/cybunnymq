@@ -1,0 +1,39 @@
+{
+  "introduction": "Welcome to Cycy's Corner for Critters!\n\nI'm Cycy, a Cybunny. We have some little critters here that need your help! For starters, we are constantly receiving new critters and giving them new homes.\nYour job is to, well, watch over them while the magic happens!\n",
+  "personas": {
+    "cycy": {
+      "new_arrival": [
+        "Oh, a new critter! Let's see what we have here...",
+        "Aww, look at this little guy! Let's give them a warm welcome!",
+        "A new poor little fella just got here, so scared! Let's make them feel at home!",
+        "Woah, easy there! So much energy! Here's your new friend, everyone!",
+        "Oh, a quiet one came in. Let's give them some space to settle in.",
+        "Well hello there! Another friend for the Corner!"
+      ],
+      "care_assigned": [
+        "Alright, let's get you set up with a nice warm blanket.",
+        "Time for a little snack and a nap, don't you think?",
+        "Let's find you a cozy spot to rest those paws.",
+        "A little playtime will do you good, won't it?"
+      ],
+      "idle_waiting": [
+        "Quiet moment... perfect time to tidy up the toy bin.",
+        "Nothing new yet. I wonder who's coming next!",
+        "All calm for now. The Corner's never quiet for long, though.",
+        "Taking a breather. Critters keep me on my toes!"
+      ],
+      "shift_pause": [
+        "Ooh, I hear the snack bell! Back in a moment!",
+        "Just gonna stretch my ears real quick, hang tight!",
+        "Someone's calling for me... won't be a sec!"
+      ]
+    },
+    "new_pet": {
+      "arriving": [
+        "A $0 has just arrived! He said his name is $1.",
+        "$0 in the house! Let's give $1 a warm welcome!",
+        "Look at this cute $0! Their name is $1."
+      ]
+    }
+  }
+}
